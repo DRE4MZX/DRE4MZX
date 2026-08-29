@@ -49,7 +49,11 @@ DRE4MZX@lab:~$ cat focus.txt
 <h2>Tools I reach for</h2>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind,nodejs,postgres,redis,prisma,docker,aws,linux,graphql&theme=dark&perline=12" alt="Next.js, React, TypeScript, Tailwind CSS, Node.js, PostgreSQL, Redis, Prisma, Docker, AWS, Linux, GraphQL" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,framer,nodejs,postgres,redis,prisma&theme=dark&perline=12" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS, Framer, Node.js, PostgreSQL, Redis, Prisma" />
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=graphql,socketio,docker,aws,linux,git,githubactions,vercel,nginx,postman,figma&theme=dark&perline=11" alt="GraphQL, Socket.IO, Docker, AWS, Linux, Git, GitHub Actions, Vercel, Nginx, Postman, Figma" />
 </p>
 
 <p align="center">
