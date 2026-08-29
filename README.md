@@ -20,7 +20,7 @@ DRE4MZX@lab:~$ cat focus.txt
 
 • product engineering
 • backend systems
-• real-time workflows
+• security testing
 • reliable delivery
       </pre>
     </td>
@@ -49,11 +49,21 @@ DRE4MZX@lab:~$ cat focus.txt
 <h2>Tools I reach for</h2>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,framer,nodejs,postgres,redis,prisma&theme=dark&perline=12" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS, Framer, Node.js, PostgreSQL, Redis, Prisma" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,nodejs,postgres,redis,prisma,graphql&theme=dark&perline=12" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS, Node.js, PostgreSQL, Redis, Prisma, GraphQL" />
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=graphql,socketio,docker,aws,linux,git,githubactions,vercel,nginx,postman,figma&theme=dark&perline=11" alt="GraphQL, Socket.IO, Docker, AWS, Linux, Git, GitHub Actions, Vercel, Nginx, Postman, Figma" />
+  <img src="https://skillicons.dev/icons?i=docker,aws,linux,git,githubactions,vercel,nginx,postman,figma&theme=dark&perline=9" alt="Docker, AWS, Linux, Git, GitHub Actions, Vercel, Nginx, Postman, Figma" />
+</p>
+
+<h2>Security toolkit</h2>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" alt="Burp Suite" />
+  <img src="https://img.shields.io/badge/OWASP_ZAP-00549E?style=for-the-badge&logo=owasp&logoColor=white" alt="OWASP ZAP" />
+  <img src="https://img.shields.io/badge/Nmap-214478?style=for-the-badge&logo=nmap&logoColor=white" alt="Nmap" />
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark" />
+  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux" />
 </p>
 
 <p align="center">
